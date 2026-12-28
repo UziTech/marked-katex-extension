@@ -64,7 +64,7 @@
     "@semantic-release/release-notes-generator": "^15.0.1",
     "@types/node": "^26.6.12",
     "cheerio": "^1.2.0",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "jiti": "^2.7.0",
     "katex": "^0.19.1",
     "marked": "^18.4.2",
